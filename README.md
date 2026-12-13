@@ -19,7 +19,12 @@ ou directement **dans le navigateur** (Chrome / Edge), sans rien installer.
   texte et emojis défilants, photos transformées en pixel art.
 - **Créez des motifs avec une IA** : l'onglet « Créer avec l'IA » écrit pour vous le texte à
   coller dans ChatGPT ou Claude, puis importe directement le motif qu'elle renvoie.
+- **🎵 Mode Musique (Noël)** : deux sapins qui chantent **chacun leur tour** en rythme (ou Père Noël et bonhomme de neige, égaliseur), au son du micro, de l'ordinateur ou d'un fichier audio.
 - Animations qui traversent les deux rideaux, effets, couleurs, vitesse et luminosité.
+
+## Documentation du protocole
+
+Comment dialoguer avec ces rideaux en Bluetooth : [protocole-ble-rideaux-led](https://github.com/NathStudio/protocole-ble-rideaux-led).
 
 ## Licence
 
